@@ -1,34 +1,35 @@
-# 👋 Hi, I'm Deepak Kumar
+# Hi, I'm Deepak Kumar 👋
 
-### 📊 Aspiring Data Analyst | SQL | Excel | Python | Power BI
+### 📊 Data Analyst | SQL | Excel | Python | Power BI
 
 Welcome to my GitHub profile!
 
-I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.
+I'm a Data Analyst focused on transforming raw data into meaningful insights and helping businesses make data-driven decisions.
 
-I'm building my analytical skills through hands-on projects, real-world datasets, and continuous learning.
+I work with SQL, Excel, Python, and Power BI to clean, analyze, visualize, and interpret data.
 
 ---
 
 ## 🚀 About Me
 
-- 🔍 Interested in Data Analytics and Business Intelligence.
-- 📊 Practicing data cleaning, analysis, and visualization.
-- 💻 Building practical projects using SQL, Excel, Python, and Power BI.
-- 🌱 Continuously learning new analytical tools and techniques.
-- 🎯 Working towards becoming a professional Data Analyst.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 💻 Skilled in SQL, Excel, Python, and Power BI.
+- 🔍 Experienced in data cleaning, data manipulation, and exploratory data analysis.
+- 📈 Interested in building interactive dashboards and extracting business insights.
+- 🎯 Focused on solving real-world business problems through data.
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Skill | Technologies |
+| Category | Technologies |
 |---|---|
 | Database | SQL, MySQL |
 | Spreadsheet | Microsoft Excel |
 | Programming | Python |
 | Data Analysis | Pandas, NumPy |
 | Visualization | Power BI |
+| Business Intelligence | Dashboard Development, DAX |
 | Version Control | Git, GitHub |
 
 ---
@@ -37,60 +38,38 @@ I'm building my analytical skills through hands-on projects, real-world datasets
 
 ### 1. 🛒 Superstore SQL Business Analysis
 - Analyzed retail sales data using SQL.
-- Practiced JOINs, GROUP BY, aggregate functions, and business queries.
-- Explored sales and business performance.
+- Used JOINs, GROUP BY, subqueries, and aggregate functions.
+- Identified sales trends and business performance insights.
 
-### 2. 📈 Excel Data Cleaning
+### 2. 📈 Excel Data Cleaning and Analysis
 - Cleaned and organized raw datasets.
-- Practiced Excel formulas and data preparation.
-- Improved data quality for analysis.
+- Used Excel formulas and data analysis techniques.
+- Prepared datasets for business reporting.
 
 ### 3. 🏪 Retail Sales Analysis
-- Explored retail sales datasets.
-- Practiced SQL-based business analysis.
-- Worked on extracting meaningful business insights.
+- Performed data analysis using SQL.
+- Explored product and sales performance.
+- Extracted meaningful business insights.
 
-**Explore all my projects:** [Data Analyst Repository](https://github.com/Deepak-24-lang/Data_Analyst)
-
----
-
-## 📚 Currently Learning
-
-- Advanced SQL
-- Python for Data Analytics
-- Power BI Dashboards
-- Exploratory Data Analysis (EDA)
-- Business Intelligence
+### 📁 Explore My Projects
+[Data Analyst Repository](https://github.com/Deepak-24-lang/Data_Analyst)
 
 ---
 
-## 🌐 My Portfolio
+## 🌐 Portfolio
 
-🚀 **[Visit My Live Data Analyst Portfolio](https://deepak-24-lang.github.io/Data_Analyst/)**
+🚀 [Visit My Data Analyst Portfolio](https://deepak-24-lang.github.io/Data_Analyst/)
 
 ---
 
 ## 🤝 Connect With Me
 
-- 💻 **GitHub:** [Deepak-24-lang](https://github.com/Deepak-24-lang)
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/deepak24kumar/)
-- 🌐 **Portfolio:** [View My Portfolio](https://deepak-24-lang.github.io/Data_Analyst/)
-
-Feel free to connect with me and explore my data analytics projects!
+- 💻 GitHub: [Deepak-24-lang](https://github.com/Deepak-24-lang)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/deepak24kumar/)
+- 🌐 Portfolio: [My Portfolio](https://deepak-24-lang.github.io/Data_Analyst/)
 
 ---
 
 ### ⭐ Thanks for visiting my profile!
 
-Turning data into insights, one project at a time.
-
-
-## 🛠️ Technologies & Tools
-
-![SQL](https://img.shields.io/badge/SQL-Learning-blue?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-Learning-green?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Learning-yellow?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-Learning-orange?style=for-the-badge&logo=powerbi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Version_Control-red?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github&logoColor=white)
-
+**Turning Data Into Insights Through Analysis and Visualization.**
