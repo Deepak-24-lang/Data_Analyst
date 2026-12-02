@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Deepak Kumar's Data Analyst Portfolio showcasing SQL, Excel, Python, Pandas, NumPy and Power BI projects.">
     <title>Deepak Kumar | Data Analyst Portfolio</title>
 
     <style>
@@ -24,14 +25,14 @@
         }
 
         header {
-            background: #17365d;
+            background: linear-gradient(135deg, #17365d, #24558a);
             color: white;
             text-align: center;
-            padding: 65px 20px;
+            padding: 75px 20px;
         }
 
         header h1 {
-            font-size: 38px;
+            font-size: 40px;
             margin-bottom: 5px;
         }
 
@@ -40,12 +41,17 @@
             font-size: 21px;
         }
 
+        header p {
+            font-size: 17px;
+        }
+
         nav {
             background: #102944;
             padding: 14px;
             text-align: center;
             position: sticky;
             top: 0;
+            z-index: 100;
         }
 
         nav a {
@@ -60,15 +66,15 @@
         }
 
         main {
-            max-width: 950px;
+            max-width: 1000px;
             margin: 30px auto;
             padding: 0 20px;
         }
 
         section {
             background: white;
-            padding: 28px;
-            margin-bottom: 22px;
+            padding: 30px;
+            margin-bottom: 25px;
             border-radius: 10px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
@@ -89,17 +95,33 @@
 
         .project {
             background: #f4f7fb;
-            padding: 15px;
+            padding: 20px;
             border-left: 4px solid #17365d;
-            margin: 15px 0;
-            border-radius: 5px;
+            margin: 20px 0;
+            border-radius: 7px;
+        }
+
+        .project img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        .project a {
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .project a:hover {
+            text-decoration: underline;
         }
 
         .skills span {
             display: inline-block;
             background: #e4edf7;
             color: #17365d;
-            padding: 7px 13px;
+            padding: 8px 15px;
             margin: 5px;
             border-radius: 20px;
             font-size: 14px;
@@ -117,18 +139,30 @@
             color: white;
         }
 
+        footer p {
+            margin: 5px;
+        }
+
         @media (max-width: 600px) {
             header h1 {
-                font-size: 28px;
+                font-size: 29px;
+            }
+
+            header h2 {
+                font-size: 17px;
             }
 
             nav a {
                 display: inline-block;
-                margin: 5px;
+                margin: 5px 8px;
             }
 
             section {
                 padding: 20px;
+            }
+
+            main {
+                padding: 0 12px;
             }
         }
     </style>
@@ -138,37 +172,48 @@
 
 <header>
     <h1>Hi, I'm Deepak Kumar! 👋</h1>
-   <h2>Data Analyst | SQL | Excel | Python | Power BI</h2>
-    <p>Turning raw data into meaningful business insights.</p>
+    <h2>Data Analyst | SQL | Excel | Python | Power BI</h2>
+    <p>Turning Raw Data Into Meaningful Business Insights.</p>
 </header>
 
 <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
-    <a href="#learning">Learning</a>
+    <a href="#tools">Tools</a>
     <a href="#contact">Contact</a>
 </nav>
 
 <main>
 
+    <!-- ABOUT ME -->
+
     <section id="about">
         <h2>👨‍💻 About Me</h2>
 
         <p>
-            I'm an aspiring Data Analyst passionate about transforming
-            raw data into meaningful insights and supporting data-driven
-            business decisions.
+            I'm a Data Analyst passionate about transforming raw
+            data into meaningful insights and supporting
+            data-driven business decisions.
+        </p>
+
+        <p>
+            I work with SQL, Microsoft Excel, Python and Power BI
+            to perform data cleaning, data analysis,
+            visualization and business reporting.
         </p>
 
         <ul>
             <li>Interested in Data Analytics and Business Intelligence.</li>
-            <li>Practicing data cleaning, analysis and visualization.</li>
-            <li>Building practical projects using SQL, Excel, Python and Power BI.</li>
-            <li>Continuously learning analytical tools and techniques.</li>
-            <li>Working towards becoming a professional Data Analyst.</li>
+            <li>Skilled in data cleaning, analysis and visualization.</li>
+            <li>Working with SQL, Excel, Python and Power BI.</li>
+            <li>Building practical projects using real-world datasets.</li>
+            <li>Focused on solving business problems through data.</li>
         </ul>
     </section>
+
+
+    <!-- TECHNICAL SKILLS -->
 
     <section id="skills">
         <h2>🛠️ Technical Skills</h2>
@@ -181,141 +226,210 @@
             <span>Pandas</span>
             <span>NumPy</span>
             <span>Power BI</span>
+            <span>Power Query</span>
+            <span>DAX</span>
             <span>Git</span>
             <span>GitHub</span>
         </div>
 
-        <h3>What I have learned</h3>
+        <h3>🎯 Skills & Expertise</h3>
+
         <ul>
-            <li><b>SQL:</b> JOINs, GROUP BY, aggregate functions and business queries.</li>
-            <li><b>Excel:</b> Data cleaning, formulas and data preparation.</li>
-            <li><b>Power BI:</b> Data visualization, dashboards and business reporting.</li>
-            <li><b>Python:</b> Currently developing programming skills.</li>
+            <li>
+                <b>SQL:</b> SELECT, WHERE, ORDER BY, GROUP BY,
+                JOINs, Subqueries, CTEs, Window Functions,
+                Aggregate Functions and Business Queries.
+            </li>
+
+            <li>
+                <b>Excel:</b> Data Cleaning, Formulas,
+                Functions, Pivot Tables and Data Analysis.
+            </li>
+
+            <li>
+                <b>Python:</b> Python Fundamentals,
+                Data Structures, Functions and Data Handling.
+            </li>
+
+            <li>
+                <b>Pandas & NumPy:</b> Data Manipulation,
+                Data Cleaning, Filtering and Numerical Analysis.
+            </li>
+
+            <li>
+                <b>Power BI:</b> Data Visualization,
+                Interactive Dashboards, Data Modeling and Reporting.
+            </li>
+
+            <li>
+                <b>Power Query & DAX:</b> Data Transformation,
+                Calculated Measures and Business Calculations.
+            </li>
+
+            <li>
+                <b>Data Analytics:</b> Exploratory Data Analysis (EDA),
+                Data Cleaning and Data Transformation.
+            </li>
+
+            <li>
+                <b>Business Intelligence:</b> Business Reporting,
+                Performance Analysis and Insight Generation.
+            </li>
         </ul>
     </section>
+
+
+    <!-- FEATURED PROJECTS -->
 
     <section id="projects">
         <h2>📂 Featured Projects</h2>
 
         <div class="project">
             <h3>🛒 Superstore SQL Business Analysis</h3>
+
             <p>
-                Analyzed retail sales data using SQL.
-                Practiced JOINs, GROUP BY, aggregate functions
-                and business queries.
+                Analyzed retail sales data using SQL to explore
+                business performance and identify meaningful
+                sales insights.
             </p>
+
+            <p>
+                <b>Skills:</b> SQL, MySQL, JOINs,
+                GROUP BY, Aggregate Functions.
+            </p>
+
+            <a href="https://github.com/Deepak-24-lang/Data_Analyst"
+               target="_blank" rel="noopener noreferrer">
+                View Project on GitHub →
+            </a>
         </div>
 
+
         <div class="project">
-            <h3>📈 Excel Data Cleaning</h3>
+            <h3>📈 Excel Data Cleaning and Analysis</h3>
+
             <p>
-                Cleaned and organized raw datasets.
-                Practiced Excel formulas and data preparation
+                Cleaned and organized raw datasets using Excel.
+                Applied formulas and data preparation techniques
                 to improve data quality.
             </p>
+
+            <p>
+                <b>Skills:</b> Microsoft Excel,
+                Data Cleaning, Formulas and Pivot Tables.
+            </p>
+
+            <a href="https://github.com/Deepak-24-lang/Data_Analyst"
+               target="_blank" rel="noopener noreferrer">
+                View Project on GitHub →
+            </a>
         </div>
+
 
         <div class="project">
             <h3>🏪 Retail Sales Analysis</h3>
+
             <p>
                 Explored retail sales datasets and performed
-                SQL-based business analysis to extract insights.
+                SQL-based business analysis to extract
+                meaningful business insights.
             </p>
+
+            <p>
+                <b>Skills:</b> SQL, Data Analysis,
+                Business Queries.
+            </p>
+
+            <a href="https://github.com/Deepak-24-lang/Data_Analyst"
+               target="_blank" rel="noopener noreferrer">
+                View Project on GitHub →
+            </a>
         </div>
 
-     
 
-<div class="project">
-    <h3>📊 Superstore Intermediate Dashboard</h3>
+        <div class="project">
+            <h3>📊 Superstore Intermediate Dashboard</h3>
 
-    <img
-        src="power%20bi/images/Superstore_Intermediate.png"
-        alt="Superstore Intermediate Power BI Dashboard"
-        style="width:100%; border-radius:8px; margin:10px 0;"
-    >
+            <img
+                src="power%20bi/images/Superstore_Intermediate.png"
+                alt="Superstore Intermediate Power BI Dashboard"
+                loading="lazy"
+            >
 
-    <p>
-        An intermediate Power BI project focused on
-        retail sales analysis and business performance.
-    </p>
+            <p>
+                An intermediate Power BI project focused on
+                retail sales analysis and business performance.
+            </p>
 
-    <p><b>Tools:</b> Power BI, Power Query, DAX</p>
+            <p>
+                <b>Tools:</b> Power BI, Power Query, DAX.
+            </p>
 
-    <a href="https://github.com/Deepak-24-lang/Data_Analyst/blob/main/power%20bi/Superstore_Intermediate.pbix"
-       target="_blank">
-        View Intermediate Project →
-    </a>
-</div>
+            <a href="https://github.com/Deepak-24-lang/Data_Analyst/blob/main/power%20bi/Superstore_Intermediate.pbix"
+               target="_blank" rel="noopener noreferrer">
+                View Intermediate Project →
+            </a>
+        </div>
 
-<div class="project">
-    <h3>📈 Superstore Advanced Dashboard</h3>
 
-    <img
-        src="power%20bi/images/Superstore_Advanced.png"
-        alt="Superstore Advanced Power BI Dashboard"
-        style="width:100%; border-radius:8px; margin:10px 0;"
-    >
+        <div class="project">
+            <h3>📈 Superstore Advanced Dashboard</h3>
 
-    <p>
-        An advanced Power BI project demonstrating
-        business analysis and data visualization.
-    </p>
+            <img
+                src="power%20bi/images/Superstore_Advanced.png"
+                alt="Superstore Advanced Power BI Dashboard"
+                loading="lazy"
+            >
 
-    <p><b>Tools:</b> Power BI, Power Query, DAX</p>
+            <p>
+                An advanced Power BI project demonstrating
+                business analysis, data visualization
+                and interactive reporting.
+            </p>
 
-    <a href="https://github.com/Deepak-24-lang/Data_Analyst/blob/main/power%20bi/Superstore_Advanced.pbix"
-       target="_blank">
-        View Advanced Project →
-    </a>
-</div>
-## 🎯 Skills & Expertise
+            <p>
+                <b>Tools:</b> Power BI, Power Query, DAX.
+            </p>
 
-- SQL – Joins, Subqueries, CTEs, Window Functions, Aggregate Functions
-- Excel – Data Cleaning, Formulas, Pivot Tables, Data Analysis
-- Python – Python Fundamentals, Pandas, NumPy
-- Power BI – Data Visualization, Interactive Dashboards, DAX
-- Exploratory Data Analysis (EDA)
-- Data Cleaning and Data Transformation
-- Business Intelligence and Reporting
+            <a href="https://github.com/Deepak-24-lang/Data_Analyst/blob/main/power%20bi/Superstore_Advanced.pbix"
+               target="_blank" rel="noopener noreferrer">
+                View Advanced Project →
+            </a>
+        </div>
 
 
         <p>
             <a href="https://github.com/Deepak-24-lang/Data_Analyst"
-               target="_blank">
+               target="_blank" rel="noopener noreferrer">
                 Explore All Projects on GitHub →
             </a>
         </p>
+
     </section>
 
-    <section id="learning">
-        <h2>📚 Currently Learning</h2>
 
-        <ul>
-            <li>Python for Data Analytics</li>
-            <li>Advanced SQL</li>
-            <li>Exploratory Data Analysis (EDA)</li>
-            <li>Business Intelligence</li>
-        </ul>
+    <!-- TECHNOLOGIES -->
 
-        <p>
-            My goal is to develop strong analytical skills
-            and build practical projects using real-world datasets.
-        </p>
-    </section>
-
-    <section>
+    <section id="tools">
         <h2>🌐 Technologies & Tools</h2>
 
         <div class="skills">
             <span>SQL</span>
+            <span>MySQL</span>
             <span>Excel</span>
             <span>Python</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
             <span>Power BI</span>
-            <span>MySQL</span>
+            <span>Power Query</span>
+            <span>DAX</span>
             <span>Git</span>
             <span>GitHub</span>
         </div>
     </section>
+
+
+    <!-- CONTACT -->
 
     <section id="contact" class="contact">
         <h2>🤝 Connect With Me</h2>
@@ -323,26 +437,33 @@
         <p>
             <b>GitHub:</b>
             <a href="https://github.com/Deepak-24-lang"
-               target="_blank">Visit GitHub</a>
+               target="_blank" rel="noopener noreferrer">
+                Visit GitHub
+            </a>
         </p>
 
         <p>
             <b>LinkedIn:</b>
             <a href="https://www.linkedin.com/in/deepak24kumar/"
-               target="_blank">Connect on LinkedIn</a>
+               target="_blank" rel="noopener noreferrer">
+                Connect on LinkedIn
+            </a>
         </p>
 
         <p>
-            Feel free to connect with me and explore my
-            data analytics projects!
+            Feel free to connect with me and explore
+            my data analytics projects!
         </p>
     </section>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
     <p>© 2026 Deepak Kumar | Data Analyst Portfolio</p>
-    <p>Turning data into insights, one project at a time.</p>
+    <p>Turning Data Into Insights, One Project at a Time.</p>
 </footer>
 
 </body>
